@@ -1,0 +1,47 @@
+/* 中文字体定义 */
+
+/* 宋体 */
+@font-face {
+  font-family: '宋体';
+  src: url('@/assets/fonts/SimSun.ttc') format('truetype');
+  font-display: swap;
+}
+
+/* 仿宋 */
+@font-face {
+  font-family: '仿宋';
+  src: url('@/assets/fonts/FangSong.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* 仿宋_GB2312 */
+@font-face {
+  font-family: '仿宋_GB2312';
+  src:
+    url('@/assets/fonts/FangSong_GB2312.woff2') format('woff2'),
+    url('@/assets/fonts/FangSong_GB2312.woff') format('woff');
+  font-display: swap;
+}
+
+/* 楷体_GB2312 */
+@font-face {
+  font-family: '楷体';
+  src: url('@/assets/fonts/KaiTi_GB2312.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* 黑体 */
+@font-face {
+  font-family: '黑体';
+  src: url('@/assets/fonts/SimHei.otf') format('opentype');
+  font-display: swap;
+}
+
+/* 小标宋 */
+@font-face {
+  font-family: '小标宋';
+  src:
+    url('@/assets/fonts/XiaoBiaoSong.woff2') format('woff2'),
+    url('@/assets/fonts/XiaoBiaoSong.woff') format('woff');
+  font-display: swap;
+}
